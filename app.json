@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "IPL Trump Card",
+    "slug": "ipl-trump-card",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "splash": { "backgroundColor": "#0d0d1a" },
+    "web": {
+      "name": "IPL Trump Card Game",
+      "themeColor": "#FFD700",
+      "backgroundColor": "#0d0d1a"
+    },
+    "android": { "package": "com.dipak.ipltrump" },
+    "ios": { "bundleIdentifier": "com.dipak.ipltrump" }
+  }
+}
